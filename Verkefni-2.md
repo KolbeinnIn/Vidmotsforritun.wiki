@@ -4,5 +4,5 @@
     **Frame buffer:** er hluti af vinnsluminninu sem geymir gögnin sem keyra í raun skjáinn í dag eru skjákortin komin með þessar upplýsingar í kjarnana sína.<br>
     **Raster-scan:** ???<br>
     **Refresh rate:** er endurnýjunar tíðni á skjám, flestir tölvuskjáir eru 60Hz, þá endurnýjar hann sig 60 sinnum/sek. Góðir leikjaskjáir eru oftast 144Hz alveg upp í 240Hz<br>
-    **WebGL og OpenGL:** OpenGL "cross-language", "cross-platform" API til að rendera 2D og 3D grafík. WebGL er JavaScript API byggt á OpenGL ES 2.0 til að rendera 2D og 3D grafík í browserum sem styðja það.<br>
+    **WebGL og OpenGL:** OpenGL er "cross-language", "cross-platform" API til að rendera 2D og 3D grafík. WebGL er JavaScript API byggt á OpenGL ES 2.0 til að rendera 2D og 3D grafík í browserum sem styðja það.<br>
 
